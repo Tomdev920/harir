@@ -2,372 +2,319 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>حرير — أقمشة حرير التوت بالمومي</title>
-<meta name="description" content="أقمشة حرير التوت بدرجة 6A من 8 إلى 19 مومي، تُقص بالمتر أو تتخاط على مقاسك.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حرير — حرير التوت بالمومي</title>
+<meta name="description" content="حرير التوت بدرجة 6A من 8 إلى 19 مومي، بيتقص بالمتر وبيتخاط على مقاسك.">
+<meta name="theme-color" content="#2a1810">
+<meta property="og:title" content="حرير — حرير التوت بالمومي">
+<meta property="og:description" content="قماش بيتقص بالمتر، وبيتخاط على مقاسك.">
+<meta property="og:image" content="hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap" rel="stylesheet">
+<link rel="preload" href="hero.jpg" as="image">
 <style>
-  :root{
-    --paper:#f7f3ec;
-    --card:#fffdf9;
-    --raised:#efe9df;
-    --ink:#1f1b16;
-    --ink-2:#5e554a;
-    --muted:#6d6457;
-    --line:rgba(31,27,22,.10);
-    --line-strong:rgba(31,27,22,.18);
-    --accent:#8c2f2a;
-    --ease:cubic-bezier(.22,1,.36,1);
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0;background:var(--paper);color:var(--ink);
-    font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;
-    font-size:16px;line-height:1.75;
-  }
-  h1,h2,h3{margin:0;font-weight:400;line-height:1.35}
-  p{margin:0}
-  a{color:inherit;text-decoration:none}
-  button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-  .wrap{max-width:1160px;margin:0 auto;padding-inline:32px}
-  .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
-  :focus-visible{outline:2px solid var(--ink-2);outline-offset:3px;border-radius:4px}
+:root{
+  --ink:#2a1810;
+  --ink-2:#341d12;
+  --bone:#f7e9e5;
+  --bone-2:#dcc0bc;
+  --muted:#a9847f;
+  --line:rgba(247,233,229,.14);
+  --accent:#b02a45;
+  --display:'Bodoni Moda',ui-serif,Georgia,serif;
+  --text:'Amiri',serif;
+  --pad:clamp(20px,3.2vw,56px);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--ink)}
+body{
+  margin:0;background:var(--ink);color:var(--bone);
+  font-family:var(--text);
+  font-size:16px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{margin:0;font-weight:400;line-height:1.35}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{display:block}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:var(--pad)}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--bone);outline-offset:3px}
 
-  /* header */
-  .site-head{border-bottom:1px solid var(--line)}
-  .head-in{display:flex;align-items:center;gap:32px;height:76px}
-  .brand{display:flex;align-items:baseline;gap:10px}
-  .brand-name{font-family:'Amiri',serif;font-size:26px;line-height:1}
-  .brand-note{font-size:12px;color:var(--muted);letter-spacing:0}
-  .nav{display:flex;gap:24px;font-size:14px;color:var(--ink-2);margin-inline-start:auto}
-  .nav a{transition:color 140ms var(--ease)}
-  .nav a:hover{color:var(--ink)}
-  .order-btn{
-    display:inline-flex;align-items:center;gap:8px;
-    border:1px solid var(--line-strong);border-radius:8px;
-    height:38px;padding-inline:14px;font-size:14px;
-    transition:background-color 140ms var(--ease),border-color 140ms var(--ease);
-  }
-  .order-btn:hover{background:var(--raised);border-color:var(--line-strong)}
-  .order-btn .count{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;color:var(--ink-2)}
+/* header */
+.site-head{
+  position:fixed;inset-block-start:0;inset-inline:0;z-index:20;
+  border-block-end:1px solid transparent;
+  transition:background-color .28s var(--ease),border-color .28s var(--ease);
+}
+.site-head.is-solid{background:var(--ink);border-block-end-color:var(--line)}
+.head-in{display:flex;align-items:center;gap:28px;height:68px}
+.brand{font-size:23px;line-height:1;color:var(--bone)}
+.nav{display:flex;gap:24px;font-size:14px;color:var(--bone-2);margin-inline-start:auto}
+.nav a{transition:color .14s var(--ease)}
+.nav a:hover{color:var(--bone)}
+.tray{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--line);border-radius:2px;
+  height:36px;padding-inline:14px;font-size:14px;color:var(--bone);
+  transition:background-color .14s var(--ease),border-color .14s var(--ease);
+}
+.tray:hover{background:rgba(247,233,229,.06);border-color:rgba(247,233,229,.28)}
+.tray .count{color:var(--bone-2)}
 
-  /* hero */
-  .hero{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;padding-block:64px 72px}
-  .eyebrow{font-size:13px;color:var(--muted);margin-bottom:20px}
-  .hero h1{font-family:'Amiri',serif;font-size:56px;line-height:1.28;margin-bottom:20px}
-  .lede{font-size:17px;color:var(--ink-2);max-width:33em}
-  .actions{display:flex;align-items:center;gap:24px;margin-top:32px}
-  .btn-primary{
-    display:inline-flex;align-items:center;height:46px;padding-inline:22px;
-    background:var(--ink);color:var(--paper);border-radius:8px;font-size:15px;
-    transition:background-color 140ms var(--ease);
-  }
-  .btn-primary:hover{background:#332c24}
-  .link-quiet{font-size:15px;color:var(--ink-2);border-bottom:1px solid var(--line-strong);padding-bottom:2px;transition:color 140ms var(--ease),border-color 140ms var(--ease)}
-  .link-quiet:hover{color:var(--ink);border-color:var(--ink-2)}
-  .specs{display:flex;gap:32px;margin:40px 0 0;padding:20px 0 0;border-top:1px solid var(--line)}
-  .spec{display:flex;flex-direction:column;gap:2px}
-  .spec dt{font-size:12px;color:var(--muted)}
-  .spec dd{margin:0;font-size:15px;font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums}
-  .hero-visual{margin:0}
-  .hero-visual svg{display:block;width:100%;height:auto}
-  .hero-visual figcaption{margin-top:14px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:12px}
-  .hero-visual figcaption .mono{color:var(--ink-2)}
+/* hero stage */
+.stage{
+  position:relative;height:100svh;min-height:600px;
+  overflow:hidden;background-color:#2a1810;isolation:isolate;
+}
+.layer{position:absolute;inset:0}
+.layer--photo{z-index:1}
+.layer--word{z-index:3;pointer-events:none}
+.layer--subject{z-index:4;pointer-events:none}
+.photo{width:100%;height:100%;object-fit:cover;object-position:52% 16%}
+.wordmark{
+  position:absolute;left:50%;top:50%;
+  transform:translate(-50%,-50%);
+  margin:0;width:min(92vw,108vh);line-height:0;
+  color:var(--bone);fill:currentColor;
+}
+.wordmark svg{display:block;width:100%;height:auto}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip-path:inset(50%);white-space:nowrap;border:0}
 
-  /* section frame */
-  .section{padding-block:80px}
-  .section-head{max-width:36em;margin-bottom:36px}
-  .section-head h2{font-family:'Amiri',serif;font-size:34px;margin-bottom:10px}
-  .section-head p{color:var(--ink-2);font-size:16px}
-  .stitch{height:0;border-top:1px solid var(--line);position:relative;margin-top:18px}
-  .stitch::before{
-    content:"";position:absolute;inset-inline-start:0;top:-1px;width:88px;height:1px;
-    background:repeating-linear-gradient(to left,var(--accent) 0 5px,transparent 5px 10px);
-  }
+/* one light sweep: passes once on load, then the frame is still */
+.sweep{
+  position:absolute;z-index:5;inset-block:-30% 0;inset-inline-start:-12vw;
+  width:46vw;pointer-events:none;mix-blend-mode:screen;
+  background:linear-gradient(90deg,
+    rgba(255,240,235,0) 0%,
+    rgba(255,240,235,.05) 20%,
+    rgba(255,242,236,.22) 46%,
+    rgba(255,240,235,.05) 74%,
+    rgba(255,240,235,0) 100%);
+  transform:rotate(-15deg) translateX(-62vw);
+}
+.sweep.is-on{animation:sheen 2.7s var(--ease) .3s forwards}
+@keyframes sheen{
+  from{transform:rotate(-15deg) translateX(-62vw)}
+  to{transform:rotate(-15deg) translateX(160vw)}
+}
 
-  /* momme */
-  .cloth{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
-  .cloth p{color:var(--ink-2);margin-bottom:16px}
-  .momme{border-top:1px solid var(--line)}
-  .momme-head{font-size:12px;color:var(--muted);padding-block:10px}
-  .momme-head .m,.momme-head .u,.momme-head .n{color:var(--muted);font-family:'IBM Plex Sans Arabic',sans-serif}
-  .momme-row{display:grid;grid-template-columns:88px 1fr auto;gap:16px;align-items:baseline;padding-block:14px;border-bottom:1px solid var(--line);font-size:15px}
-  .momme-row .m{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;color:var(--ink)}
-  .momme-row .u{color:var(--ink-2)}
-  .momme-row .n{font-size:13px;color:var(--muted)}
-  .cloth-note{font-size:14px;color:var(--muted);margin-top:20px}
+.copy{
+  position:absolute;z-index:7;
+  inset-block-end:calc(var(--pad) + 4px);
+  inset-inline-end:var(--pad);
+  max-width:min(30ch,32vw);
+}
+.copy__eyebrow{font-size:13px;color:var(--bone-2);margin-block-end:10px}
+.copy__head{font-size:clamp(22px,1.85vw,30px);line-height:1.4;margin-block-end:14px}
+.copy__line{font-size:15px;line-height:1.75;color:var(--bone-2);margin-block-end:22px;max-width:26ch}
+.copy__action{
+  display:inline-block;font-size:14px;color:var(--bone);
+  border-block-end:1px solid var(--accent);padding-block-end:3px;
+}
+.copy__action:hover{color:var(--bone-2)}
+.credit{
+  position:absolute;z-index:7;
+  inset-block-end:calc(var(--pad) + 4px);
+  inset-inline-start:var(--pad);
+  font-size:12px;line-height:1.6;color:var(--muted);max-width:22ch;
+}
+.grain{
+  position:absolute;inset:0;z-index:8;pointer-events:none;
+  opacity:.055;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
 
-  /* collection */
-  .featured{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:56px}
-  .swatch{border-radius:4px;background-color:var(--c,#8c2f2a);position:relative;overflow:hidden;
-    background-image:
-      repeating-linear-gradient(0deg,rgba(0,0,0,.13) 0 1px,transparent 1px 3px),
-      repeating-linear-gradient(90deg,rgba(255,255,255,.13) 0 1px,transparent 1px 3px),
-      linear-gradient(115deg,rgba(255,255,255,.16) 0 18%,rgba(0,0,0,.14) 34%,rgba(255,255,255,.08) 52%,rgba(0,0,0,.12) 72%,rgba(255,255,255,.12) 100%);
-  }
-  .featured-visual{margin:0}
-  .featured-visual svg{display:block;width:100%;height:auto}
-  .swatch.thumb{width:64px;height:64px;border-radius:3px;flex:none}
-  .swatch::after{content:"";position:absolute;inset-inline:0;bottom:0;height:6px;
-    background:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 4px,transparent 4px 8px);opacity:.5}
-  .piece h3{font-family:'Amiri',serif;font-size:30px;margin-bottom:6px}
-  .piece .desc{color:var(--ink-2);font-size:15px;margin-bottom:20px}
-  .piece-specs{display:grid;grid-template-columns:repeat(3,auto);gap:24px;justify-content:start;margin:0 0 24px;padding:0}
-  .piece-specs div{display:flex;flex-direction:column}
-  .piece-specs dt{font-size:12px;color:var(--muted)}
-  .piece-specs dd{margin:0;font-size:14px;font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums}
-  .price{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;font-size:20px;unicode-bidi:isolate}
-  .price small{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:12px;color:var(--muted);margin-inline-start:6px}
-  .add{
-    display:inline-flex;align-items:center;gap:8px;height:40px;padding-inline:16px;
-    border:1px solid var(--line-strong);border-radius:8px;font-size:14px;
-    transition:background-color 140ms var(--ease);
-  }
-  .add:hover{background:var(--raised)}
-  .add[data-in="1"]{background:var(--raised)}
-  .rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-  .row{display:grid;grid-template-columns:64px 1fr auto auto;gap:20px;align-items:center;padding-block:18px;border-bottom:1px solid var(--line)}
-  .row-name{font-size:16px;margin-bottom:2px}
-  .row-spec{font-size:13px;color:var(--muted);font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums}
+/* shop, below the hero: quiet chrome, the photograph stays the loud thing */
+.section{padding-block:clamp(56px,7vw,104px)}
+.section--line{border-block-start:1px solid var(--line)}
+.section-head{max-width:40em;margin-block-end:40px}
+.section-head h2{font-size:clamp(26px,2.6vw,36px);line-height:1.4;margin-block-end:12px}
+.section-head p{font-size:16px;line-height:1.75;color:var(--bone-2)}
+.stitch{width:96px;height:1px;margin-block-start:20px;background:repeating-linear-gradient(to left,var(--accent) 0 6px,transparent 6px 12px)}
 
-  /* care */
-  .care{background:var(--card);border-block:1px solid var(--line)}
-  .care-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
-  .care-item h3{font-size:15px;margin-bottom:6px}
-  .care-item p{font-size:14px;color:var(--ink-2)}
-  .care-item .num{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);display:block;margin-bottom:10px}
+.cloth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.cloth p{color:var(--bone-2);margin-block-end:16px}
+.cloth-note{font-size:14px;color:var(--muted)}
+.momme{border-block-start:1px solid var(--line)}
+.momme-row{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding-block:14px;border-block-end:1px solid var(--line);font-size:15px}
+.momme-row .m{color:var(--bone);font-variant-numeric:tabular-nums}
+.momme-row .u{color:var(--bone-2)}
+.momme-row .n{font-size:13px;color:var(--muted)}
+.momme-head{font-size:12px;color:var(--muted);padding-block:10px}
 
-  /* footer */
-  .site-foot{padding-block:48px 56px;font-size:13px;color:var(--muted)}
-  .foot-in{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
-  .foot-brand{font-family:'Amiri',serif;font-size:20px;color:var(--ink);margin-bottom:4px}
-  .slot{font-family:'IBM Plex Mono',monospace;color:var(--ink-2)}
+.featured{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-block-end:56px}
+.featured img{width:100%;height:auto;border-radius:2px}
+.piece h3{font-size:clamp(22px,2.2vw,28px);line-height:1.4;margin-block-end:8px}
+.piece .desc{font-size:15px;color:var(--bone-2);margin-block-end:20px}
+.piece-specs{display:grid;grid-template-columns:repeat(3,auto);gap:24px;justify-content:start;margin:0 0 24px;padding:0}
+.piece-specs div{display:flex;flex-direction:column;gap:2px}
+.piece-specs dt{font-size:12px;color:var(--muted)}
+.piece-specs dd{margin:0;font-size:14px;color:var(--bone);font-variant-numeric:tabular-nums}
+.buy{display:flex;align-items:center;gap:20px}
+.price{font-size:19px;color:var(--bone);font-variant-numeric:tabular-nums}
+.price small{font-size:12px;color:var(--muted);margin-inline-start:6px}
+.add{
+  display:inline-flex;align-items:center;height:40px;padding-inline:16px;
+  border:1px solid var(--line);border-radius:2px;font-size:14px;color:var(--bone);
+  transition:background-color .14s var(--ease),border-color .14s var(--ease);
+}
+.add:hover{background:rgba(247,233,229,.07);border-color:rgba(247,233,229,.3)}
+.add[data-in="1"]{background:rgba(247,233,229,.1)}
+.rows{list-style:none;margin:0;padding:0;border-block-start:1px solid var(--line)}
+.row{display:grid;grid-template-columns:72px minmax(0,1fr) auto auto;gap:20px;align-items:center;padding-block:16px;border-block-end:1px solid var(--line)}
+.row img{width:72px;height:72px;object-fit:cover;border-radius:2px}
+.row-name{font-size:16px;margin-block-end:2px}
+.row-spec{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
 
-  /* order dialog */
-  dialog{
-    border:1px solid var(--line-strong);border-radius:12px;padding:0;width:min(460px,92vw);
-    background:var(--card);color:var(--ink);box-shadow:0 8px 24px rgba(31,27,22,.10);
-  }
-  dialog::backdrop{background:rgba(31,27,22,.32)}
-  .order-in{padding:24px}
-  .order-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
-  .order-head h2{font-family:'Amiri',serif;font-size:22px}
-  .order-list{list-style:none;margin:0 0 16px;padding:0}
-  .order-line{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding-block:10px;border-bottom:1px solid var(--line);font-size:14px}
-  .qty{display:flex;align-items:center;gap:6px;font-family:'IBM Plex Mono',monospace}
-  .qty button{width:26px;height:26px;border:1px solid var(--line-strong);border-radius:6px;line-height:1;transition:background-color 140ms var(--ease)}
-  .qty button:hover{background:var(--raised)}
-  .order-total{display:flex;justify-content:space-between;align-items:baseline;padding-top:12px;font-size:15px}
-  .order-total .mono{font-size:18px}
-  .order-actions{display:flex;gap:12px;margin-top:20px}
-  .order-note{font-size:12px;color:var(--muted);margin-top:14px}
-  .empty{font-size:14px;color:var(--muted);padding-block:12px}
+.care-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.care-item .num{display:block;font-size:12px;color:var(--muted);margin-block-end:10px}
+.care-item h3{font-size:16px;margin-block-end:6px}
+.care-item p{font-size:14px;line-height:1.7;color:var(--bone-2)}
 
-  /* entrance */
-  @media (prefers-reduced-motion:no-preference){
-    .hero-copy > *{animation:rise 420ms var(--ease) both}
-    .hero-copy > *:nth-child(2){animation-delay:60ms}
-    .hero-copy > *:nth-child(3){animation-delay:120ms}
-    .hero-copy > *:nth-child(4){animation-delay:180ms}
-    .hero-visual{animation:rise 520ms var(--ease) both;animation-delay:80ms}
-    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-  }
+.site-foot{border-block-start:1px solid var(--line);padding-block:40px 48px;font-size:13px;color:var(--muted)}
+.foot-in{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.foot-brand{font-size:20px;color:var(--bone);margin-block-end:4px}
+.foot-credit{max-width:34ch;line-height:1.7}
 
-  @media (max-width:980px){
-    .hero{grid-template-columns:1fr;gap:40px;padding-block:48px 64px}
-    .hero h1{font-size:40px}
-    .hero-visual{order:2}
-    .cloth{grid-template-columns:1fr;gap:32px}
-    .featured{grid-template-columns:1fr;gap:24px}
-    .care-grid{grid-template-columns:1fr 1fr}
-    .nav{display:none}
-  }
-  @media (max-width:620px){
-    .wrap{padding-inline:20px}
-    .hero h1{font-size:32px}
-    .section{padding-block:56px}
-    .section-head h2{font-size:26px}
-    .specs{gap:20px;flex-wrap:wrap}
-    .row{grid-template-columns:52px 1fr auto;row-gap:10px}
-    .row .price{grid-column:2 / span 1;grid-row:2}
-    .row .add{grid-column:3;grid-row:2}
-    .swatch.thumb{width:52px;height:52px}
-    .care-grid{grid-template-columns:1fr}
-    .piece h3{font-size:24px}
-    .momme-row{grid-template-columns:70px 1fr;row-gap:2px}
-    .momme-row .n{grid-column:2}
-  }
+/* order tray */
+dialog{
+  border:1px solid var(--line);border-radius:4px;padding:0;
+  width:min(440px,92vw);background:var(--ink-2);color:var(--bone);
+}
+dialog::backdrop{background:rgba(12,2,4,.62)}
+.order-in{padding:24px}
+.order-head{display:flex;justify-content:space-between;align-items:center;margin-block-end:16px}
+.order-head h2{font-size:21px;line-height:1.4}
+.close{font-size:13px;color:var(--bone-2);border-block-end:1px solid var(--line);padding-block-end:2px}
+.close:hover{color:var(--bone)}
+.order-list{list-style:none;margin:0 0 16px;padding:0}
+.order-line{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding-block:10px;border-block-end:1px solid var(--line);font-size:14px}
+.qty{display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.qty button{width:26px;height:26px;border:1px solid var(--line);border-radius:2px;line-height:1;transition:background-color .14s var(--ease)}
+.qty button:hover{background:rgba(247,233,229,.08)}
+.order-total{display:flex;justify-content:space-between;align-items:baseline;padding-block-start:12px;font-size:15px}
+.order-total span:last-child{font-size:18px;font-variant-numeric:tabular-nums}
+.order-actions{display:flex;gap:12px;margin-block-start:20px}
+.btn-primary{display:inline-flex;align-items:center;height:40px;padding-inline:18px;background:var(--bone);color:var(--ink);border-radius:2px;font-size:14px}
+.btn-primary:hover{background:#fff}
+.order-note{font-size:12px;line-height:1.7;color:var(--muted);margin-block-start:14px}
+.empty{font-size:14px;color:var(--muted);padding-block:12px}
+
+@media (prefers-reduced-motion:no-preference){
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .copy > *{animation:rise .5s var(--ease) both}
+  .copy > *:nth-child(2){animation-delay:70ms}
+  .copy > *:nth-child(3){animation-delay:140ms}
+  .copy > *:nth-child(4){animation-delay:210ms}
+}
+@media (prefers-reduced-motion:reduce){
+  .sweep{display:none}
+  .copy > *{animation:none}
+}
+
+@media (max-width:900px){
+  .nav{display:none}
+  .tray{margin-inline-start:auto}
+  .cloth{grid-template-columns:1fr;gap:32px}
+  .featured{grid-template-columns:1fr;gap:28px}
+  .care-grid{grid-template-columns:1fr 1fr;gap:28px}
+  .copy{max-width:none;inset-inline:var(--pad)}
+  .copy__line{max-width:none}
+  .credit{inset-block-end:auto;inset-block-start:88px;max-width:40ch}
+}
+@media (max-width:620px){
+  .wordmark{width:112vw;top:46%;transform:translate(-50%,-50%)}
+  .photo{object-position:56% 12%}
+  .row{grid-template-columns:56px minmax(0,1fr) auto;row-gap:12px}
+  .row img{width:56px;height:56px}
+  .row .price{grid-column:2;grid-row:2}
+  .row .add{grid-column:3;grid-row:2}
+  .care-grid{grid-template-columns:1fr}
+  .momme-row{grid-template-columns:60px minmax(0,1fr);row-gap:2px}
+  .momme-row .n{grid-column:2}
+}
 </style>
 </head>
 <body>
 
-<header class="site-head">
+<header class="site-head" id="head">
   <div class="wrap head-in">
-    <div class="brand">
-      <span class="brand-name">حرير</span>
-      <span class="brand-note">أقمشة حرير التوت</span>
-    </div>
+    <a class="brand" href="#top">حرير</a>
     <nav class="nav">
-      <a href="#collection">المجموعة</a>
       <a href="#cloth">الأوزان</a>
+      <a href="#collection">المجموعة</a>
       <a href="#care">العناية</a>
     </nav>
-    <button class="order-btn" id="open-order" type="button" aria-haspopup="dialog">
-      الطلب <span class="count" id="order-count">0</span>
+    <button class="tray" id="open-order" type="button" aria-haspopup="dialog">
+      الطلب <span class="count num" id="order-count">0</span>
     </button>
   </div>
 </header>
 
-<main>
-  <section class="hero wrap">
-    <div class="hero-copy">
-      <p class="eyebrow">حرير التوت · من 8 إلى 19 مومي</p>
-      <h1>حرير التوت، تقيسه بإيدك قبل ما يتخاط</h1>
-      <p class="lede">خمس قطع من حرير التوت بدرجة 6A: إيشارب، طرحة، شيفون بالمتر، قميص، وربطة عنق. وزن كل قطعة مكتوب قبل ما تختار.</p>
-      <div class="actions">
-        <a class="btn-primary" href="#collection">شوف المجموعة</a>
-        <a class="link-quiet" href="#cloth">إيه الفرق بين الأوزان</a>
-      </div>
-      <dl class="specs">
-        <div class="spec"><dt>الوزن بالمومي</dt><dd><bdi dir="ltr">8 – 19</bdi></dd></div>
-        <div class="spec"><dt>درجة الخيط</dt><dd><bdi dir="ltr">6A</bdi></dd></div>
-        <div class="spec"><dt>عرض القماش</dt><dd><bdi dir="ltr">114</bdi> سم</dd></div>
-      </dl>
+<main id="top">
+
+  <section class="stage">
+    <div class="layer layer--photo">
+      <img class="photo" src="hero.jpg" width="1800" height="2250" fetchpriority="high"
+           alt="روب حرير مطبوع بالورد، معلّق على باب في أوضة ضلمة">
     </div>
-    <figure class="hero-visual">
-      <svg viewBox="0 0 600 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="قطعة حرير قرمزي مطوية، معلّقة بثناية في أعلاها">
-<defs>
-  <linearGradient id="hgA" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#6b2419"/><stop offset="0.24" stop-color="#a04a38"/>
-    <stop offset="0.50" stop-color="#d49279"/><stop offset="0.76" stop-color="#8e3a2c"/>
-    <stop offset="1" stop-color="#5d1c14"/>
-  </linearGradient>
-  <linearGradient id="hgB" x1="1" y1="0" x2="0" y2="0">
-    <stop offset="0" stop-color="#5d1c14"/><stop offset="0.26" stop-color="#8e3a2c"/>
-    <stop offset="0.52" stop-color="#c47a63"/><stop offset="0.78" stop-color="#a04a38"/>
-    <stop offset="1" stop-color="#6b2419"/>
-  </linearGradient>
-  <linearGradient id="hpool" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#3d120c" stop-opacity="0"/>
-    <stop offset="0.62" stop-color="#3d120c" stop-opacity="0.10"/>
-    <stop offset="1" stop-color="#3d120c" stop-opacity="0.30"/>
-  </linearGradient>
-  <linearGradient id="hband" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#6b2419"/><stop offset="0.7" stop-color="#8e3a2c"/><stop offset="1" stop-color="#a04a38"/>
-  </linearGradient>
-  <linearGradient id="hhemgrad" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#7a2c20"/><stop offset="1" stop-color="#4a1710"/>
-  </linearGradient>
-  <radialGradient id="hsheen" cx="0.36" cy="0.30" r="0.62">
-    <stop offset="0" stop-color="#f0c3ad" stop-opacity="0.24"/>
-    <stop offset="1" stop-color="#f0c3ad" stop-opacity="0"/>
-  </radialGradient>
-  <filter id="hsoft" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="12"/></filter>
-  <pattern id="hweave" width="3.5" height="3.5" patternUnits="userSpaceOnUse">
-    <path d="M0,0.5 H3.5" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.6"/>
-    <path d="M0.5,0 V3.5" stroke="#3d120c" stroke-opacity="0.05" stroke-width="0.6"/>
-  </pattern>
-</defs>
-<rect x="0" y="0" width="600" height="760" fill="#8a3a2e"/>
-<ellipse cx="300.0" cy="746" rx="324.0" ry="24" fill="#3d120c" opacity="0.14" filter="url(#hsoft)"/>
-<path d="M-3.4,0 C19.6,220 8.2,517 -14.8,734.0 L46.4,725.9 C69.3,517 80.8,220 57.8,0 Z" fill="url(#hgA)"/><path d="M58.6,0 C79.4,220 70.8,517 50.0,725.3 L120.7,718.3 C141.5,517 150.2,220 129.4,0 Z" fill="url(#hgB)"/><path d="M130.3,0 C148.7,220 143.1,517 124.7,718.1 L198.9,722.0 C217.2,517 222.8,220 204.4,0 Z" fill="url(#hgA)"/><path d="M205.2,0 C221.4,220 218.6,517 202.4,722.4 L258.0,731.3 C274.2,517 277.1,220 260.9,0 Z" fill="url(#hgB)"/><path d="M261.7,0 C247.7,220 247.7,517 261.7,732.0 L339.0,745.1 C325.0,517 325.0,220 339.0,0 Z" fill="url(#hgA)"/><path d="M339.9,0 C323.5,220 326.5,517 342.8,745.6 L405.9,750.0 C389.5,517 386.5,220 402.9,0 Z" fill="url(#hgB)"/><path d="M403.7,0 C385.1,220 390.9,517 409.5,750.0 L478.8,745.1 C460.3,517 454.5,220 473.0,0 Z" fill="url(#hgA)"/><path d="M473.9,0 C453.0,220 461.9,517 482.8,744.6 L557.9,731.7 C536.9,517 528.0,220 549.0,0 Z" fill="url(#hgB)"/><path d="M549.8,0 C526.7,220 538.3,517 561.4,731.1 L615.0,724.6 C591.9,517 580.3,220 603.4,0 Z" fill="url(#hgA)"/>
-<path d="M58.2,0 C59.6,258 56.0,517 48.0,725.6" stroke="#2f0c08" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M58.2,0 C59.6,258 56.0,517 48.0,725.6" transform="translate(4,0)" stroke="#f0c3ad" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M129.8,0 C133.2,258 130.7,517 122.7,718.2" stroke="#2f0c08" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M129.8,0 C133.2,258 130.7,517 122.7,718.2" transform="translate(4,0)" stroke="#f0c3ad" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M204.9,0 C210.3,258 208.9,517 200.9,722.2" stroke="#2f0c08" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M204.9,0 C210.3,258 208.9,517 200.9,722.2" transform="translate(4,0)" stroke="#f0c3ad" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M261.2,0 C268.1,258 267.6,517 259.6,731.6" stroke="#2f0c08" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M261.2,0 C268.1,258 267.6,517 259.6,731.6" transform="translate(4,0)" stroke="#f0c3ad" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M339.5,0 C348.5,258 349.1,517 341.1,745.3" stroke="#2f0c08" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M339.5,0 C348.5,258 349.1,517 341.1,745.3" transform="translate(4,0)" stroke="#f0c3ad" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M403.3,0 C414.1,258 415.6,517 407.6,750.0" stroke="#2f0c08" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M403.3,0 C414.1,258 415.6,517 407.6,750.0" transform="translate(4,0)" stroke="#f0c3ad" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M473.5,0 C486.2,258 488.8,517 480.8,744.9" stroke="#2f0c08" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M473.5,0 C486.2,258 488.8,517 480.8,744.9" transform="translate(4,0)" stroke="#f0c3ad" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M549.5,0 C564.2,258 567.9,517 559.9,731.3" stroke="#2f0c08" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M549.5,0 C564.2,258 567.9,517 559.9,731.3" transform="translate(4,0)" stroke="#f0c3ad" stroke-opacity="0.20" stroke-width="1.4" fill="none"/>
-<path d="M0.0,734.0 L15.0,731.2 L30.0,728.6 L45.0,726.1 L60.0,723.8 L75.0,721.8 L90.0,720.2 L105.0,719.0 L120.0,718.3 L135.0,718.0 L150.0,718.2 L165.0,718.9 L180.0,720.0 L195.0,721.5 L210.0,723.4 L225.0,725.6 L240.0,728.1 L255.0,730.8 L270.0,733.5 L285.0,736.3 L300.0,738.9 L315.0,741.5 L330.0,743.8 L345.0,745.8 L360.0,747.5 L375.0,748.8 L390.0,749.6 L405.0,750.0 L420.0,749.9 L435.0,749.3 L450.0,748.3 L465.0,746.8 L480.0,745.0 L495.0,742.8 L510.0,740.4 L525.0,737.7 L540.0,735.0 L555.0,732.2 L570.0,729.5 L585.0,727.0 L600.0,724.6 L600,760 L0,760 Z" fill="url(#hhemgrad)"/>
-<rect x="0" y="0" width="600" height="760" fill="url(#hpool)"/>
-<rect x="0" y="0" width="600" height="760" fill="url(#hsheen)"/>
-<rect x="0" y="0" width="600" height="760" fill="url(#hweave)"/>
-<path d="M0,0 H600 V34 H0 Z" fill="url(#hband)" opacity="0.75"/>
-<path d="M0,34 H600" stroke="#f0c3ad" stroke-opacity="0.30" stroke-width="1.5"/>
-<path d="M0,36 H600" stroke="#3d120c" stroke-opacity="0.35" stroke-width="3"/>
-<path d="M600,34 L600,213 L450,34 Z" fill="#b96a52" opacity="0.95"/>
-<path d="M600,34 L600,213 L450,34" fill="none" stroke="#2f0c08" stroke-opacity="0.30" stroke-width="2"/>
-<path d="M600,36 L600,210 L454,36" fill="none" stroke="#f0c3ad" stroke-opacity="0.25" stroke-width="1.2"/>
-</svg>
-      <figcaption><span>قرمز طبيعي</span><span class="mono">حرير توت · 16 مومي</span></figcaption>
-    </figure>
+    <div class="layer layer--word">
+      <h1 class="wordmark"><svg viewBox="45 -1529 3683 3064" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">
+      <path d="M1871.5 -1500V-1461H1691.5V-39H1871.5V0H1201.5V-39H1381.5V-721H842.5V-39H1021.5V0H350.5V-39H531.5V-1461H350.5V-1500H1021.5V-1461H842.5V-759H1381.5V-1461H1201.5V-1500Z M2264.5 -465V-504H2879.5V-465ZM2741.5 -1529 3258.5 -39H3412.5V0H2723.5V-39H2898.5L2529.5 -1178L2130.5 -39H2342.5V0H1901.5V-39H2085.5L2611.5 -1529Z"/>
+      <path d="M406.0 760V736H696.0Q792.0 736 856.5 701.0Q921.0 666 953.5 591.0Q986.0 516 986.0 396Q986.0 277 953.5 202.5Q921.0 128 856.5 93.5Q792.0 59 696.0 59H45.0V20H746.0Q912.0 20 1038.5 60.0Q1165.0 100 1236.0 183.0Q1307.0 266 1307.0 396Q1307.0 526 1240.0 606.0Q1173.0 686 1047.5 723.0Q922.0 760 746.0 760ZM45.0 1520V1481H757.0V1520ZM246.0 1499V41H556.0V1499ZM1236.0 1535Q1134.0 1535 1075.5 1503.0Q1017.0 1471 989.5 1417.0Q962.0 1363 954.0 1295.5Q946.0 1228 945.5 1155.5Q945.0 1083 939.5 1015.5Q934.0 948 912.0 894.0Q890.0 840 839.0 808.0Q788.0 776 696.0 776H406.0V755H856.0Q995.0 755 1076.0 794.0Q1157.0 833 1197.0 898.0Q1237.0 963 1250.0 1040.5Q1263.0 1118 1263.0 1195.0Q1263.0 1272 1266.0 1337.0Q1269.0 1402 1288.0 1441.5Q1307.0 1481 1358.0 1481Q1390.0 1481 1416.0 1474.0Q1442.0 1467 1463.0 1457L1476.0 1495Q1452.0 1508 1387.5 1521.5Q1323.0 1535 1236.0 1535Z M1496.0 1520V1481H1717.0V59H1496.0V20H2267.0V59H2027.0V1481H2267.0V1520Z M2658.0 760V736H2948.0Q3044.0 736 3108.5 701.0Q3173.0 666 3205.5 591.0Q3238.0 516 3238.0 396Q3238.0 277 3205.5 202.5Q3173.0 128 3108.5 93.5Q3044.0 59 2948.0 59H2297.0V20H2998.0Q3164.0 20 3290.5 60.0Q3417.0 100 3488.0 183.0Q3559.0 266 3559.0 396Q3559.0 526 3492.0 606.0Q3425.0 686 3299.5 723.0Q3174.0 760 2998.0 760ZM2297.0 1520V1481H3009.0V1520ZM2498.0 1499V41H2808.0V1499ZM3488.0 1535Q3386.0 1535 3327.5 1503.0Q3269.0 1471 3241.5 1417.0Q3214.0 1363 3206.0 1295.5Q3198.0 1228 3197.5 1155.5Q3197.0 1083 3191.5 1015.5Q3186.0 948 3164.0 894.0Q3142.0 840 3091.0 808.0Q3040.0 776 2948.0 776H2658.0V755H3108.0Q3247.0 755 3328.0 794.0Q3409.0 833 3449.0 898.0Q3489.0 963 3502.0 1040.5Q3515.0 1118 3515.0 1195.0Q3515.0 1272 3518.0 1337.0Q3521.0 1402 3540.0 1441.5Q3559.0 1481 3610.0 1481Q3642.0 1481 3668.0 1474.0Q3694.0 1467 3715.0 1457L3728.0 1495Q3704.0 1508 3639.5 1521.5Q3575.0 1535 3488.0 1535Z"/>
+    </svg><span class="sr">حرير</span></h1>
+    </div>
+    <div class="layer layer--subject">
+      <img class="photo" src="hero-silk.webp" alt="" aria-hidden="true">
+    </div>
+    <div class="sweep" id="sweep" aria-hidden="true"></div>
+    <div class="copy">
+      <p class="copy__eyebrow">حرير التوت · من 8 إلى 19 مومي</p>
+      <p class="copy__head">قماش بيتقص بالمتر، وبيتخاط على مقاسك</p>
+      <p class="copy__line">الدفعة الحالية كلها من طبعة واحدة، فاوانيا على أرضية فيروزية، ووزن كل قطعة مكتوب قبل ما تختار.</p>
+      <a class="copy__action" href="#collection">شوف المجموعة</a>
+    </div>
+    <p class="credit">تصوير Lisa Fotios على Pexels · رخصة Pexels</p>
+    <div class="grain" aria-hidden="true"></div>
   </section>
 
   <section class="section wrap" id="cloth">
     <div class="section-head">
       <h2>الحرير بيتقاس بالمومي</h2>
-      <p>المومي وزن، مش سماكة. كل مومي يساوي 4.34 جرام في المتر المربع، وكل ما الرقم يعلى القماش يبقى أتقل وأكثر سترًا وأقل شفافية.</p>
+      <p>المومي وزن مش سماكة. كل مومي 4.34 جرام في المتر المربع، وكل ما الرقم يعلى القماش يبقى أتقل وأكثر سترًا.</p>
       <div class="stitch"></div>
     </div>
     <div class="cloth">
       <div>
-        <p>الدرجة من A إلى 6A تقيس طول خيط الشرنقة ونقاءه. الخيط الأطول يتلف أقل وبيتعمل منه قماش أقل عُقدة، و6A هي أعلى درجة. كل القطع عندنا 6A.</p>
-        <p>الوزن اللي تختاره على حسب الاستخدام: الشيفون للصيف، 16 مومي للإيشارب والربطة، و19 مومي للقميص واللبس الثقيل.</p>
+        <p>الدرجة من A إلى 6A تقيس طول خيط الشرنقة ونقاءه. الخيط الأطول بيتلف أقل وبيطلع منه قماش أقل عُقدة، و6A أعلى درجة. كل القطع عندنا 6A.</p>
+        <p>الوزن تختاره على حسب الاستخدام: الشيفون للصيف، 16 مومي للإيشارب والربطة، و19 مومي للقميص واللبس التقيل.</p>
         <p class="cloth-note">الأرقام مكتوبة على كل قطعة في المجموعة.</p>
       </div>
       <div class="momme">
         <div class="momme-row momme-head"><span class="m">المومي</span><span class="u">القماش</span><span class="n">يُستخدم في</span></div>
-        <div class="momme-row"><span class="m">8</span><span class="u">شيفون خفيف، شفاف</span><span class="n">طرح صيفية</span></div>
-        <div class="momme-row"><span class="m">12</span><span class="u">حرير خفيف، ساتر</span><span class="n">طرح وإيشاربات</span></div>
-        <div class="momme-row"><span class="m">16</span><span class="u">حرير متوسط</span><span class="n">إيشاربات مطبوعة وربطات</span></div>
-        <div class="momme-row"><span class="m">19</span><span class="u">ساتان ثقيل</span><span class="n">قمصان وفساتين</span></div>
+        <div class="momme-row"><span class="m num">8</span><span class="u">شيفون خفيف، شفاف</span><span class="n">طرح صيفية</span></div>
+        <div class="momme-row"><span class="m num">12</span><span class="u">حرير خفيف، ساتر</span><span class="n">طرح وإيشاربات</span></div>
+        <div class="momme-row"><span class="m num">16</span><span class="u">حرير متوسط</span><span class="n">إيشاربات مطبوعة وربطات</span></div>
+        <div class="momme-row"><span class="m num">19</span><span class="u">ساتان تقيل</span><span class="n">قمصان وفساتين</span></div>
       </div>
     </div>
   </section>
 
-  <section class="section wrap" id="collection">
+  <section class="section section--line wrap" id="collection">
     <div class="section-head">
       <h2>المجموعة</h2>
-      <p>خمس قطع، وكل واحدة مكتوب وزنها ومقاسها.</p>
+      <p>خمس قطع من نفس الحرير، وكل واحدة مكتوب وزنها ومقاسها.</p>
       <div class="stitch"></div>
     </div>
 
     <article class="featured">
-      <figure class="featured-visual"><svg viewBox="0 0 600 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="قطعة حرير عاجي مطوية على سطح">
-<defs>
-  <linearGradient id="fgA" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#b9a67f"/><stop offset="0.24" stop-color="#e2d5b9"/>
-    <stop offset="0.50" stop-color="#fdf8ea"/><stop offset="0.76" stop-color="#cfbf9e"/>
-    <stop offset="1" stop-color="#a99570"/>
-  </linearGradient>
-  <linearGradient id="fgB" x1="1" y1="0" x2="0" y2="0">
-    <stop offset="0" stop-color="#a99570"/><stop offset="0.26" stop-color="#cfbf9e"/>
-    <stop offset="0.52" stop-color="#f6efdd"/><stop offset="0.78" stop-color="#e2d5b9"/>
-    <stop offset="1" stop-color="#b9a67f"/>
-  </linearGradient>
-  <linearGradient id="fpool" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#6f6046" stop-opacity="0"/>
-    <stop offset="0.62" stop-color="#6f6046" stop-opacity="0.10"/>
-    <stop offset="1" stop-color="#6f6046" stop-opacity="0.30"/>
-  </linearGradient>
-  <linearGradient id="fband" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#b9a67f"/><stop offset="0.7" stop-color="#cfbf9e"/><stop offset="1" stop-color="#e2d5b9"/>
-  </linearGradient>
-  <linearGradient id="fhemgrad" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#cdbc9a"/><stop offset="1" stop-color="#9d8a68"/>
-  </linearGradient>
-  <radialGradient id="fsheen" cx="0.36" cy="0.30" r="0.62">
-    <stop offset="0" stop-color="#fffdf6" stop-opacity="0.24"/>
-    <stop offset="1" stop-color="#fffdf6" stop-opacity="0"/>
-  </radialGradient>
-  <filter id="fsoft" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="12"/></filter>
-  <pattern id="fweave" width="3.5" height="3.5" patternUnits="userSpaceOnUse">
-    <path d="M0,0.5 H3.5" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.6"/>
-    <path d="M0.5,0 V3.5" stroke="#6f6046" stroke-opacity="0.05" stroke-width="0.6"/>
-  </pattern>
-</defs>
-<rect x="0" y="0" width="600" height="520" fill="#ded0b4"/>
-<ellipse cx="300.0" cy="506" rx="324.0" ry="24" fill="#6f6046" opacity="0.14" filter="url(#fsoft)"/>
-<path d="M-3.3,0 C19.5,151 8.3,354 -14.4,494.0 L62.4,483.5 C85.1,354 96.2,151 73.5,0 Z" fill="url(#fgA)"/><path d="M74.5,0 C94.5,151 86.9,354 67.0,482.8 L157.7,478.5 C177.6,354 185.2,151 165.2,0 Z" fill="url(#fgB)"/><path d="M166.4,0 C183.2,151 179.6,354 162.8,478.7 L258.4,491.4 C275.2,354 278.8,151 262.0,0 Z" fill="url(#fgA)"/><path d="M263.0,0 C277.1,151 277.0,354 262.9,492.2 L331.6,504.0 C345.7,354 345.8,151 331.7,0 Z" fill="url(#fgB)"/><path d="M332.7,0 C316.0,151 319.5,354 336.2,504.7 L436.4,509.2 C419.7,354 416.2,151 433.0,0 Z" fill="url(#fgA)"/><path d="M434.1,0 C414.4,151 421.6,354 441.4,508.9 L520.8,498.5 C501.1,354 493.8,151 513.5,0 Z" fill="url(#fgB)"/><path d="M514.5,0 C492.0,151 502.9,354 525.4,497.7 L614.1,484.6 C591.5,354 580.7,151 603.2,0 Z" fill="url(#fgA)"/>
-<path d="M74.0,0 C75.8,177 72.5,354 64.5,483.2" stroke="#5f5238" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M74.0,0 C75.8,177 72.5,354 64.5,483.2" transform="translate(4,0)" stroke="#fffdf6" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M165.8,0 C170.1,177 168.2,354 160.2,478.6" stroke="#5f5238" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M165.8,0 C170.1,177 168.2,354 160.2,478.6" transform="translate(4,0)" stroke="#fffdf6" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M262.6,0 C269.6,177 269.0,354 261.0,491.8" stroke="#5f5238" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M262.6,0 C269.6,177 269.0,354 261.0,491.8" transform="translate(4,0)" stroke="#fffdf6" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M332.1,0 C341.0,177 341.5,354 333.5,504.3" stroke="#5f5238" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M332.1,0 C341.0,177 341.5,354 333.5,504.3" transform="translate(4,0)" stroke="#fffdf6" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M433.6,0 C445.2,177 447.2,354 439.2,509.0" stroke="#5f5238" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M433.6,0 C445.2,177 447.2,354 439.2,509.0" transform="translate(4,0)" stroke="#fffdf6" stroke-opacity="0.20" stroke-width="1.4" fill="none"/><path d="M514.0,0 C527.8,177 531.0,354 523.0,498.1" stroke="#5f5238" stroke-opacity="0.16" stroke-width="2" fill="none"/><path d="M514.0,0 C527.8,177 531.0,354 523.0,498.1" transform="translate(4,0)" stroke="#fffdf6" stroke-opacity="0.20" stroke-width="1.4" fill="none"/>
-<path d="M0.0,494.0 L15.0,491.2 L30.0,488.6 L45.0,486.1 L60.0,483.8 L75.0,481.8 L90.0,480.2 L105.0,479.0 L120.0,478.3 L135.0,478.0 L150.0,478.2 L165.0,478.9 L180.0,480.0 L195.0,481.5 L210.0,483.4 L225.0,485.6 L240.0,488.1 L255.0,490.8 L270.0,493.5 L285.0,496.3 L300.0,498.9 L315.0,501.5 L330.0,503.8 L345.0,505.8 L360.0,507.5 L375.0,508.8 L390.0,509.6 L405.0,510.0 L420.0,509.9 L435.0,509.3 L450.0,508.3 L465.0,506.8 L480.0,505.0 L495.0,502.8 L510.0,500.4 L525.0,497.7 L540.0,495.0 L555.0,492.2 L570.0,489.5 L585.0,487.0 L600.0,484.6 L600,520 L0,520 Z" fill="url(#fhemgrad)"/>
-<rect x="0" y="0" width="600" height="520" fill="url(#fpool)"/>
-<rect x="0" y="0" width="600" height="520" fill="url(#fsheen)"/>
-<rect x="0" y="0" width="600" height="520" fill="url(#fweave)"/>
-<path d="M0,0 H600 V26 H0 Z" fill="url(#fband)" opacity="0.75"/>
-<path d="M0,26 H600" stroke="#fffdf6" stroke-opacity="0.30" stroke-width="1.5"/>
-<path d="M0,28 H600" stroke="#6f6046" stroke-opacity="0.35" stroke-width="3"/>
-<path d="M600,26 L600,146 L450,26 Z" fill="#f2ead6" opacity="0.95"/>
-<path d="M600,26 L600,146 L450,26" fill="none" stroke="#5f5238" stroke-opacity="0.30" stroke-width="2"/>
-<path d="M600,28 L600,144 L454,28" fill="none" stroke="#fffdf6" stroke-opacity="0.25" stroke-width="1.2"/>
-</svg></figure>
+      <img src="piece-featured.jpg" width="720" height="900" loading="lazy" decoding="async"
+           alt="حرير التوت المطبوع، الفاوانيا على أرضية فيروزية">
       <div class="piece">
         <h3>إيشارب حرير مطبوع</h3>
         <p class="desc">حرير التوت 6A بطبعة عاجية، وحاشية مخيطة باليد على الأربع جهات.</p>
@@ -376,46 +323,46 @@
           <div><dt>المقاس</dt><dd><bdi dir="ltr">90 × 90</bdi> سم</dd></div>
           <div><dt>الحاشية</dt><dd>يدوي</dd></div>
         </dl>
-        <div style="display:flex;align-items:center;gap:20px">
+        <div class="buy">
           <span class="price">1,250 <small>ج.م</small></span>
-          <button class="add" type="button" data-add="ايشارب حرير مطبوع" data-price="1250">أضف للطلب</button>
+          <button class="add" type="button" data-add="إيشارب حرير مطبوع" data-price="1250">أضف للطلب</button>
         </div>
       </div>
     </article>
 
     <ul class="rows">
       <li class="row">
-        <div class="swatch thumb" style="--c:#8c2f2a" aria-hidden="true"></div>
+        <img src="p1.jpg" width="360" height="360" loading="lazy" decoding="async" alt="">
         <div>
           <div class="row-name">طرحة حرير مطرزة</div>
-          <div class="row-spec">12 مومي · 180 × 70 سم</div>
+          <div class="row-spec">12 مومي · <bdi dir="ltr">180 × 70</bdi> سم</div>
         </div>
         <span class="price">2,400 <small>ج.م</small></span>
         <button class="add" type="button" data-add="طرحة حرير مطرزة" data-price="2400">أضف</button>
       </li>
       <li class="row">
-        <div class="swatch thumb" style="--c:#1f3a5f" aria-hidden="true"></div>
+        <img src="p2.jpg" width="360" height="360" loading="lazy" decoding="async" alt="">
         <div>
           <div class="row-name">شيفون حرير بالمتر</div>
-          <div class="row-spec">8 مومي · عرض 114 سم</div>
+          <div class="row-spec">8 مومي · عرض <bdi dir="ltr">114</bdi> سم</div>
         </div>
         <span class="price">480 <small>ج.م / متر</small></span>
         <button class="add" type="button" data-add="شيفون حرير (متر)" data-price="480">أضف</button>
       </li>
       <li class="row">
-        <div class="swatch thumb" style="--c:#c9a227" aria-hidden="true"></div>
+        <img src="p3.jpg" width="360" height="360" loading="lazy" decoding="async" alt="">
         <div>
           <div class="row-name">قميص حرير ساتان</div>
-          <div class="row-spec">19 مومي · S إلى XL</div>
+          <div class="row-spec">19 مومي · <bdi dir="ltr">S – XL</bdi></div>
         </div>
         <span class="price">3,600 <small>ج.م</small></span>
         <button class="add" type="button" data-add="قميص حرير ساتان" data-price="3600">أضف</button>
       </li>
       <li class="row">
-        <div class="swatch thumb" style="--c:#4b5a44" aria-hidden="true"></div>
+        <img src="p4.jpg" width="360" height="360" loading="lazy" decoding="async" alt="">
         <div>
           <div class="row-name">ربطة عنق حرير مدبّجة</div>
-          <div class="row-spec">16 مومي · عرض 8 سم</div>
+          <div class="row-spec">16 مومي · عرض <bdi dir="ltr">8</bdi> سم</div>
         </div>
         <span class="price">950 <small>ج.م</small></span>
         <button class="add" type="button" data-add="ربطة عنق حرير" data-price="950">أضف</button>
@@ -423,7 +370,7 @@
     </ul>
   </section>
 
-  <section class="section care" id="care">
+  <section class="section section--line" id="care">
     <div class="wrap">
       <div class="section-head">
         <h2>العناية</h2>
@@ -438,6 +385,7 @@
       </div>
     </div>
   </section>
+
 </main>
 
 <footer class="site-foot">
@@ -446,7 +394,7 @@
       <div class="foot-brand">حرير</div>
       <div>أقمشة حرير التوت · الأسعار بالجنيه المصري</div>
     </div>
-    <div>الطلب على واتساب · <span class="slot">[رقم الواتساب]</span></div>
+    <p class="foot-credit">الصورة: Lisa Fotios على Pexels، برخصة Pexels. الطلب بيتجمع من الصفحة وبيتأكد على واتساب.</p>
   </div>
 </footer>
 
@@ -454,15 +402,15 @@
   <div class="order-in">
     <div class="order-head">
       <h2 id="order-title">طلبك</h2>
-      <button type="button" class="link-quiet" id="close-order">إغلاق</button>
+      <button type="button" class="close" id="close-order">إغلاق</button>
     </div>
     <ul class="order-list" id="order-list"></ul>
-    <div class="order-total"><span>الإجمالي</span><span class="mono" id="order-total">0 ج.م</span></div>
+    <div class="order-total"><span>الإجمالي</span><span id="order-total">0 ج.م</span></div>
     <div class="order-actions">
       <button class="btn-primary" type="button" id="copy-order">انسخ الطلب</button>
       <button class="add" type="button" id="clear-order">فضّي الطلب</button>
     </div>
-    <p class="order-note" id="order-note">راجع المقاسات والكميات قبل الإرسال. السعر لا يشمل أي مصاريف شحن.</p>
+    <p class="order-note" id="order-note">راجع المقاسات والكميات قبل الإرسال. السعر لا يشمل مصاريف الشحن.</p>
   </div>
 </dialog>
 
@@ -474,6 +422,8 @@
   var countEl = document.getElementById('order-count');
   var dialog = document.getElementById('order-dialog');
   var noteEl = document.getElementById('order-note');
+  var head = document.getElementById('head');
+  var sweep = document.getElementById('sweep');
 
   function money(n){ return n.toLocaleString('en-US') + ' ج.م'; }
 
@@ -503,7 +453,6 @@
       plus.addEventListener('click', function(){ item.qty++; render(); });
       qty.appendChild(minus); qty.appendChild(num); qty.appendChild(plus);
       var price = document.createElement('span');
-      price.className = 'mono';
       price.textContent = money(item.price * item.qty);
       li.appendChild(label); li.appendChild(qty); li.appendChild(price);
       listEl.appendChild(li);
@@ -550,6 +499,16 @@
       noteEl.textContent = 'المتصفح منع النسخ. حدد النص من الطلب وانسخه.';
     }
   });
+
+  function onScroll(){
+    head.classList.toggle('is-solid', window.scrollY > window.innerHeight * 0.6);
+  }
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    requestAnimationFrame(function(){ sweep.classList.add('is-on'); });
+  }
 
   render();
 })();
